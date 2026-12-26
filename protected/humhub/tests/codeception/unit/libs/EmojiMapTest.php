@@ -19,7 +19,7 @@ class EmojiMapTest extends HumHubDbTestCase
     {
         // Like in console applications, e.g. the queue runner
         $runtimeCache = Yii::$app->get('runtimeCache');
-        $counter = new class () extends DummyCache {
+        $counter = new class extends DummyCache {
             public int $calls = 0;
 
             public function getOrSet($key, $callable, $duration = null, $dependency = null)
